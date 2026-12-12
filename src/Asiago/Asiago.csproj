@@ -10,7 +10,7 @@
     <PackageReference Include="DSharpPlus" Version="5.0.0-nightly-02207" />
     <PackageReference Include="DSharpPlus.CommandsNext" Version="5.0.0-nightly-02207" />
     <PackageReference Include="DSharpPlus.SlashCommands" Version="5.0.0-nightly-02207" />
-    <PackageReference Include="Microsoft.AspNetCore.Mvc.NewtonsoftJson" Version="10.0.3" />
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.NewtonsoftJson" Version="10.0.16" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.3">
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
